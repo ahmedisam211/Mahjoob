@@ -1,0 +1,8 @@
+.narrow{max-width:42rem;margin:auto}.editor{display:grid;gap:1rem;margin-block:1rem}
+.editor label{display:grid;gap:.25rem;font-weight:700}.editor input,.editor textarea,.editor select{font-weight:400;width:100%}
+.editor .chip{display:inline-flex;align-items:center;gap:.3rem;margin-inline-end:1rem;font-weight:400}.editor .chip input{width:auto}
+fieldset{border:1px solid var(--line);border-radius:.6rem}em{color:var(--clay);font-style:normal}
+.preview{border-inline-start:3px solid var(--clay);padding-inline-start:1rem}
+.primary,button[aria-pressed=true]{background:var(--clay);border-color:var(--clay);color:var(--bg)}button:disabled{opacity:.5;cursor:wait}
+.done{max-width:28rem;margin:2rem auto;text-align:center}article.card{margin-block:1rem;overflow-wrap:anywhere}.pre{white-space:pre-wrap}
+.row{display:flex;gap:.5rem;align-items:center;padding-block:.5rem;border-bottom:1px solid var(--line)}.row span{flex:1}
