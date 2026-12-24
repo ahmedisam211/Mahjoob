@@ -1,0 +1,12 @@
+{"diwans":[
+{"id":"atfal","title_ar":"الأطفال والعساكر","description":"بيانات تجريبية"},
+{"id":"sunbula","title_ar":"السنبلة","description":"بيانات تجريبية"},
+{"id":"nafaj","title_ar":"النفاج","description":"بيانات تجريبية"}],
+"poems":[
+{"id":"p1","slug":"morning","title_ar":"صباح الحي (نموذج)","diwan_id":"atfal","theme_tags":["أطفال"],"year":1980,"full_text":"صحا الصغارُ على نشيدِ الدارِ\nوتفتّحتْ في الحيِّ كلُّ نوافذِهْ\n\nقالوا: لنا وطنٌ نلوّنُ وجهَهُ\nبالضوءِ والأقلامِ والأزهارِ","context_story":"قصة تجريبية.","glossary":[["الدار","البيت"]]},
+{"id":"p2","slug":"field","title_ar":"أغنية الحقل (نموذج)","diwan_id":"sunbula","theme_tags":["وطنيات"],"year":1975,"full_text":"في الحقلِ سنبلةٌ تقاومُ ريحَها\nوتقولُ للفلاحِ: صبرَكَ أخضرُ\n\nغدًا يعمُّ الخيرُ كلَّ مدينةٍ","glossary":[]},
+{"id":"p3","slug":"door","title_ar":"باب الجيران (نموذج)","diwan_id":"nafaj","theme_tags":["اجتماعية"],"year":1990,"full_text":"بابٌ صغيرٌ بينَ بيتينِ التقتْ\nفيه القلوبُ على الأمانِ وسلّمتْ","glossary":[["النفاج","فتحة أو باب صغير بين بيتين متجاورين"]]},
+{"id":"p4","slug":"letter","title_ar":"رسالة المساء (نموذج)","diwan_id":"nafaj","theme_tags":["وجدانيات"],"year":1985,"full_text":"كتبتُ إليكِ والمساءُ رفيقي\nوالشوقُ قنديلٌ يضيءُ طريقي","glossary":[]}],
+"media":[
+{"id":"m1","type":"recording","title_ar":"إلقاء تجريبي","poem_id":"p1","performer_ar":"مؤدٍّ تجريبي","composer_ar":"","year":2000,"source_type":"audio_url","media_url":"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"},
+{"id":"m2","type":"song","title_ar":"أغنية تجريبية","poem_id":"p2","performer_ar":"فنان تجريبي","composer_ar":"ملحن تجريبي","year":1998,"source_type":"audio_url","media_url":"https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"}]}

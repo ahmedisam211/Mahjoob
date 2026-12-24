@@ -1,0 +1,22 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أرشيف محجوب شريف</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f2e8;--card:#fffdf8;--ink:#262421;--line:#e2d8c6;--clay:#a9502f;--nile:#1f5c7a;--fs:1.45rem}
+.dark{--bg:#1b2229;--card:#242d36;--ink:#f1e8d6;--line:#3a4550;--clay:#e08a63;--nile:#7fc0dd}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Tajawal,sans-serif;padding-bottom:220px}
+a{color:var(--nile);text-decoration:none}h1,h2,h3,.verse{font-family:Amiri,serif}h1{font-size:clamp(2.2rem,8vw,4.5rem);margin:.5em 0 0;line-height:1.4}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav,main{max-width:960px;margin:auto;padding:12px 16px}nav{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+input,select,textarea,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;max-width:100%}
+button{cursor:pointer}nav input{margin-inline-start:auto}form,.col{display:grid;gap:10px}.row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;color:var(--ink);transition:border-color .2s}.card:hover{border-color:var(--clay)}
+.badge{display:inline-block;font-size:.8rem;border-inline-start:4px solid;padding-inline-start:6px;margin-inline-end:10px}
+.verse{white-space:pre-line;text-align:right;font-size:var(--fs);line-height:2.3}.card .verse{font-size:1.15rem}mark{background:#e9b44c66;color:inherit}
+#player{position:fixed;bottom:0;inset-inline:0;background:var(--card);border-top:2px solid var(--clay);padding:8px 16px}#player iframe,#player audio{width:100%;border:0;height:80px}
+</style></head><body>
+<header><nav><a href="#"><b>محجوب شريف</b></a><a href="#poems">القصائد</a><a href="#media">التسجيلات والأغاني</a><a href="#submit">ساهم في الأرشيف</a>
+<input id="q" type="search" placeholder="ابحث في القصائد والأغاني" aria-label="بحث"><button id="mode" aria-label="الوضع الليلي">◐</button></nav></header>
+<main id="app"></main><div id="player" hidden></div>
+<script src="config.js"></script><script src="data.js"></script><script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async></script><script src="app.js"></script></body></html>
